@@ -31,13 +31,13 @@ const DM_DISABLED_HELP = [
     '1. Right-click this server\'s name (mobile: tap the server name at the top).',
     '2. Open **Privacy Settings**.',
     '3. Turn on **Allow direct messages from server members**.',
-    '4. Click **Start Setup Wizard** again.',
+    '4. Click **Start Setup a1user** again.',
 ].join('\n');
 
 async function notifyWizardStarted(buttonInteraction) {
     await buttonInteraction.followUp({
         embeds: [infoEmbed(
-            'Setup Wizard Started',
+            'Setup Started - aluser',
             'Check your DMs — I sent you the first setup question there.\n\nAnswer each question in that DM. Type `skip` to keep the current value.',
         )],
         flags: MessageFlags.Ephemeral,
